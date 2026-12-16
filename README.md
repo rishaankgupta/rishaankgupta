@@ -1,31 +1,195 @@
-# 💫 About Me:
-🔭 I’m currently working on: Things I’m curious enough about to spend way too much time figuring out — lately, that’s been security research and experimental hardware.<br><br>🧑‍🤝‍🧑 I’m looking to collaborate on: Projects where nobody has the whole answer yet — especially if they involve hardware, software, security, or solving a problem people usually overlook.<br><br>🤝 I’m looking for help with: Turning the ridiculous ideas in my head into things that actually work.<br><br>🌱 I’m currently learning: Cybersecurity, electronics, embedded systems, networking, robotics — mostly by building, breaking, and rebuilding things.<br><br>💬 Ask me about: Why I think an idea is worth building, what I’m currently trying to break, or why I rejected the “obvious” solution.<br><br>⚡ Fun fact: I can spend days chasing one tiny question just because it bothers me that I don't know the answer.
+<!-- ═══════════════════════════════  HEADER  ═══════════════════════════════ -->
 
+<div align="center">
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/the_lost_boy_231) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rishaank) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:site.rishaank@gmail.com) 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3b1d6e,100:7c3aed&height=210&section=header&text=Rishaank%20Gupta&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=interpretability%20%C2%B7%20security%20research%20%C2%B7%20language%20design&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Rishaank Gupta" />
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=plastic&logo=latex&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=plastic&logo=markdown&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=plastic&logo=gnu-bash&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=plastic&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Alibaba Cloud](https://img.shields.io/badge/AlibabaCloud-%23FF6701.svg?style=plastic&logo=alibabacloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=plastic&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=plastic&logo=Cloudflare&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=plastic&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=plastic&logo=anaconda&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=plastic&logo=apachekafka) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=plastic&logo=chakraui&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=plastic&logo=chart.js&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=plastic&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=plastic&logo=django&logoColor=white) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=plastic&logo=expo&logoColor=#D04A37) ![Esbuild](https://img.shields.io/badge/esbuild-%23FFCF00.svg?style=plastic&logo=esbuild&logoColor=black) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=plastic&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=plastic&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB) ![Jinja](https://img.shields.io/badge/jinja-white.svg?style=plastic&logo=jinja&logoColor=black) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=plastic&logo=opencv&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=plastic&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=plastic&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=plastic&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=plastic&logo=reacthookform&logoColor=white) ![Semantic UI React](https://img.shields.io/badge/Semantic%20UI%20React-%2335BDB2.svg?style=plastic&logo=SemanticUIReact&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=plastic&logo=streamlit&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=plastic&logo=vite&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=plastic&logo=three.js&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=plastic&logo=nginx&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=plastic&logo=apache-tomcat&logoColor=black) ![Appwrite](https://img.shields.io/badge/Appwrite-%23FD366E.svg?style=plastic&logo=appwrite&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=plastic&logo=Amazon%20DynamoDB&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=plastic&logo=supabase&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=plastic&logo=redis&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=plastic&logo=microsoft%20sql%20server&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=plastic&logo=selenium&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=plastic&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=rishaankgupta&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=rishaankgupta&theme=midnight-purple&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=rishaankgupta&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<a href="https://github.com/rishaankgupta">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=I+train+sparse+autoencoders+to+see+inside+LLMs.;I+find+bugs+in+code+other+people+trust.;I+built+a+programming+language+in+Hinglish.;Class+11.+Ballia%2C+UP.+Mostly+on+an+Android+phone." alt="Typing intro" />
+</a>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=rishaankgupta&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+<br/>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<a href="https://arxiv.org/abs/2603.16440"><img src="https://img.shields.io/badge/arXiv-2603.16440-b31b1b?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv"/></a>
+<a href="https://www.cve.org/CVERecord?id=CVE-2026-130901"><img src="https://img.shields.io/badge/CVE-2026--130901-0d1117?style=flat-square&logo=hackthebox&logoColor=9FEF00" alt="CVE-2026-130901"/></a>
+<a href="https://mastodon.social/@bagder/117625038197906358"><img src="https://img.shields.io/badge/curl-commit%20author%20%231586-073551?style=flat-square&logo=curl&logoColor=white" alt="curl commit author 1586"/></a>
+<a href="https://pypi.org/project/codesi-lang/"><img src="https://img.shields.io/badge/PyPI-codesi--lang-3775A9?style=flat-square&logo=pypi&logoColor=white" alt="PyPI"/></a>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=rishaankgupta&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
----
-[![](https://komarev.com/ghpvc/?username=rishaankgupta&icon=0&color=0)](https://visitcount.itsvg.in)
+<br/>
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/rishaank) 
+<!-- ═══════════════════════════════  ABOUT  ═══════════════════════════════ -->
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 👋 Hi, I'm Rishaank.
+
+I'm a Class 11 student (PCM) at Gyan Peethika School in **Ballia, Uttar Pradesh**. My school has no coding club and I have no lab, so I learn by picking a question that bothers me and following it until I understand it, or until I can show the obvious answer is wrong.
+
+Almost everything on this profile was written on an **Android phone**, in Termux.
+
+So far that has led to:
+
+- a **sole-author arXiv paper** on how LLMs can be compressed;
+- **security fixes credited to me** by AWS, curl, Samlify and vltpkg;
+- a **programming language** you can write in Hinglish.
+
+<br/>
+
+<!-- ═══════════════════════════════  RESEARCH  ═══════════════════════════════ -->
+
+## 🔬 Research
+
+<table>
+<tr>
+<td>
+
+**[Capability-Guided Compression: Toward Interpretability-Aware Budget Allocation for Large Language Models](https://arxiv.org/abs/2603.16440)**
+<br/><sub>Rishaank Gupta · sole author · arXiv:2603.16440 [cs.LG] · March 2026</sub>
+
+When you prune an LLM, which parts can you safely cut? I defined **capability density**, a measure of how much distinct, consistent work a transformer component does, built from its sparse-autoencoder features.
+
+- Trained **384 TopK sparse autoencoders**, one per attention head of GPT-2 Medium.
+- Capability density turned out to be **statistically independent** of Wanda importance scores (Spearman ρ = −0.054, n = 384). It measures something the standard pruning signal misses.
+- **Negative result, reported plainly:** density-guided pruning did not beat uniform pruning (perplexity 27.87 vs 27.57). The paper diagnoses why and proposes a better test bed: larger models with pretrained SAEs.
+- No advisor and no institutional compute.
+
+</td>
+</tr>
+</table>
+
+<sub>Earlier: co-author, <a href="https://doi.org/10.5281/zenodo.16850099"><i>Humanoid Robots with Neuroadaptive Emotional Empathy</i></a> (Zenodo, 2025).</sub>
+
+<br/>
+
+<!-- ═══════════════════════════════  SECURITY  ═══════════════════════════════ -->
+
+## 🛡️ Security research
+
+I read code that other people depend on and look for the places where it trusts input it shouldn't. Every finding below was fixed by the maintainers and is publicly credited.
+
+| Project | What I found or fixed | Public credit |
+|:--|:--|:--|
+| ☁️ **AWS Labs** · document-loader MCP server | Path traversal: the tool could read files outside its allowed folder | [CVE-2026-130901](https://www.cve.org/CVERecord?id=CVE-2026-130901) · [AWS bulletin](https://aws.amazon.com/security/security-bulletins/2026-195-aws/) · [advisory](https://github.com/awslabs/mcp/security/advisories/GHSA-9wg4-8hq4-rfwv) |
+| 🌀 **curl** | Kept SSH usernames out of ordinary verbose output; they now appear only with explicit SSH tracing | [PR #22922](https://github.com/curl/curl/pull/22922) · [welcomed as commit author #1586](https://mastodon.social/@bagder/117625038197906358) by Daniel Stenberg |
+| 🔐 **Samlify** · SAML login library | Login responses accepted without a signed `InResponseTo` check | [v2.15.0 release notes](https://github.com/tngan/samlify/releases/tag/v2.15.0) (GHSA-wj54-2vfp-35f2) |
+| 📦 **vltpkg** · package manager | Command injection in CI: a crafted branch name could run commands | [GHSA-693f-5m3c-973f](https://github.com/vltpkg/vltpkg/security/advisories/GHSA-693f-5m3c-973f) · [fix](https://github.com/vltpkg/vltpkg/pull/1796) |
+| 🤖 **Claude-Skills** | Same class of shell injection in a GitHub workflow template | [fix PR #35](https://github.com/borghei/Claude-Skills/pull/35) · credited in README |
+| 🍽️ **Restaurant_IMS** | SQL injection | [CVE-2026-115999](https://vuldb.com/?id.426096) (VulDB) |
+
+<sub>More findings are in coordinated disclosure with <b>VulnCheck</b>; details stay private until they're fixed.</sub>
+
+<br/>
+
+<!-- ═══════════════════════════════  BUILDS  ═══════════════════════════════ -->
+
+## 🛠️ Things I've built
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🗣️ [Codesi](https://github.com/codesi-lang/codesi)
+**A programming language in Hinglish.**
+An interpreter written in Python, so you can code in the language you actually think in. It has auto-correction for typos (phonetic matching with confidence scores) and a **time-travel debugger** that records every step so you can replay a program backwards.
+
+<sub>`pip install codesi-lang` · Windows installer · runs on Termux</sub><br/>
+<a href="https://thecodesi.cv"><img src="https://img.shields.io/badge/site-thecodesi.cv-7c3aed?style=flat-square"/></a>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 🩻 [BodyMaps CT Viewer](https://github.com/rishaankgupta/ct-viewer)
+**A CT scan viewer that runs entirely in your browser.**
+I wrote the NIfTI file parsing, intensity windowing and multi-plane rendering from scratch, without a medical-imaging library. Your scan never leaves your machine.
+
+<br/><br/>
+<a href="https://ct-viewer-ebon.vercel.app"><img src="https://img.shields.io/badge/live-demo-7c3aed?style=flat-square"/></a>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 [Mixingo](https://mixingo.dev) <sub><kbd>in development</kbd></sub>
+**Translation for how people actually talk.**
+Hinglish, Spanglish, Taglish and Arabizi, translated so the tone and register survive instead of coming out word for word. A private beta for university and hackathon students opens soon.
+
+<br/>
+<a href="https://mixingo.dev"><img src="https://img.shields.io/badge/site-mixingo.dev-7c3aed?style=flat-square"/></a>
+<img src="https://img.shields.io/badge/status-pre--launch-f59e0b?style=flat-square"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 🏛️ [Sarkari Babu](https://github.com/rishaankgupta/SarkariBabu)
+**Government jobs and exams, in one place.**
+A full-stack portal for job notifications, admit cards, results, answer keys, scholarships and schemes across 18 categories. An admin dashboard publishes new listings without a redeploy. Installable as a PWA.
+
+<a href="https://sarkaribabu.vercel.app"><img src="https://img.shields.io/badge/live-site-7c3aed?style=flat-square"/></a>
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- ═══════════════════════════════  TOOLBOX  ═══════════════════════════════ -->
+
+## 🧰 Toolbox
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,ts,js,html,css,latex,pytorch,nextjs,react,nodejs,tailwind,linux,bash,git,github,vercel,arduino&perline=9" alt="Skills"/>
+
+<sub>sparse autoencoders · LLM pruning · statistical analysis · interpreter design · REST APIs · PyPI packaging</sub>
+
+</div>
+
+<br/>
+
+<!-- ═══════════════════════════════  OFF-SCREEN  ═══════════════════════════════ -->
+
+## 🧭 Away from the keyboard
+
+- 🧪 **CBSE Science Exhibition 2026–27, regional round.** *VIPAREET*: modelling the **Braess paradox** (why adding a road can slow everyone down) with springs, strings and a classroom route game.
+- 🏁 **Round 2** of IIT Gandhinagar's *BrainWiz* and IIT Bombay's *The Vault* pitch competition.
+- 🔥 **Arduino builds** with my electronics mentor: a fire-extinguishing robot, an obstacle-stopping car, a temperature and humidity monitor.
+- 🎓 Class 10 boards: **94.4%**, first in a class of 100+.
+- 💪 Undefeated at arm wrestling and badminton in school and around the neighbourhood. No CVE for that one, you'll have to trust me.
+
+<br/>
+
+<!-- ═══════════════════════════════  STATS  ═══════════════════════════════ -->
+
+<details>
+<summary><b>📊 GitHub stats</b></summary>
+<br/>
+<div align="center">
+<img height="165" src="https://github-readme-stats.shion.dev/api?username=rishaankgupta&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=7c3aed&text_color=c9d1d9" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=rishaankgupta&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="Top languages"/>
+<br/>
+<img src="https://streak-stats.demolab.com/?user=rishaankgupta&hide_border=true&background=0d1117&ring=7c3aed&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="Streak"/>
+</div>
+</details>
+
+<br/>
+
+<!-- ═══════════════════════════════  CONTACT  ═══════════════════════════════ -->
+
+<div align="center">
+
+### Let's talk
+
+If you're working on interpretability, security, or a problem most people walk past, I'd like to hear about it.
+
+<a href="mailto:site.rishaank@gmail.com"><img src="https://img.shields.io/badge/Email-site.rishaank%40gmail.com-7c3aed?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://linkedin.com/in/rishaank"><img src="https://img.shields.io/badge/LinkedIn-rishaank-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+
+<sub>Like what I build? <a href="https://buymeacoffee.com/rishaank">Buy me a coffee ☕</a></sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:3b1d6e,100:0d1117&height=110&section=footer" width="100%"/>
+
+</div>
