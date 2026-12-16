@@ -30,7 +30,7 @@ Almost everything on this profile was written on an **Android phone**, in Termux
 So far that has led to:
 
 - a **sole-author arXiv paper** on how LLMs can be compressed;
-- **security fixes credited to me** by AWS, curl, Samlify and vltpkg;
+- **security fixes credited to me** by AWS, Samlify and vltpkg, and a patch **merged into curl**;
 - a **programming language** you can write in Hinglish.
 
 <br/>
@@ -70,7 +70,7 @@ I read code that other people depend on and look for the places where it trusts 
 | Project | What I found or fixed | Public credit |
 |:--|:--|:--|
 | ☁️ **AWS Labs** · document-loader MCP server | Path traversal: the tool could read files outside its allowed folder | [CVE-2026-130901](https://www.cve.org/CVERecord?id=CVE-2026-130901) · [AWS bulletin](https://aws.amazon.com/security/security-bulletins/2026-195-aws/) · [advisory](https://github.com/awslabs/mcp/security/advisories/GHSA-9wg4-8hq4-rfwv) |
-| 🌀 **curl** | Kept SSH usernames out of ordinary verbose output; they now appear only with explicit SSH tracing | [PR #22922](https://github.com/curl/curl/pull/22922) · [welcomed as commit author #1586](https://mastodon.social/@bagder/117625038197906358) by Daniel Stenberg |
+| 🌀 **curl** | Kept SSH usernames out of ordinary verbose output; they now appear only with explicit SSH tracing | Merged upstream: [commit 19480eb](https://github.com/curl/curl/commit/19480eb94d) ([PR #22922](https://github.com/curl/curl/pull/22922)) · [welcomed as commit author #1586](https://mastodon.social/@bagder/117625038197906358) by Daniel Stenberg |
 | 🔐 **Samlify** · SAML login library | Login responses accepted without a signed `InResponseTo` check | [v2.15.0 release notes](https://github.com/tngan/samlify/releases/tag/v2.15.0) (GHSA-wj54-2vfp-35f2) |
 | 📦 **vltpkg** · package manager | Command injection in CI: a crafted branch name could run commands | [GHSA-693f-5m3c-973f](https://github.com/vltpkg/vltpkg/security/advisories/GHSA-693f-5m3c-973f) · [fix](https://github.com/vltpkg/vltpkg/pull/1796) |
 | 🤖 **Claude-Skills** | Same class of shell injection in a GitHub workflow template | [fix PR #35](https://github.com/borghei/Claude-Skills/pull/35) · credited in README |
@@ -138,6 +138,42 @@ A full-stack portal for job notifications, admit cards, results, answer keys, sc
 
 <!-- ═══════════════════════════════  TOOLBOX  ═══════════════════════════════ -->
 
+## ⚡ Electronics
+
+Before I wrote interpreters, I wired sensors. I built these at school with my electronics mentor, **Pankaj Kumar**.
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+
+### 🔥
+**Fire-extinguishing robot**
+<br/><sub>Ultrasonic, flame and smoke sensors drive a pump that puts the fire out.</sub>
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### 🚗
+**Obstacle-stopping car**
+<br/><sub>Senses what's ahead and stops before it hits it.</sub>
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### 🌡️
+**Temperature & humidity monitor**
+<br/><sub>Keeps track of a room's temperature and humidity.</sub>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+<a href="https://drive.google.com/file/d/1tnX-16Rly4_TQD2tY1St_pLfmAwqWA2c/view"><img src="https://img.shields.io/badge/photos%20%26%20build%20notes-view-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Photos and build notes"/></a>
+</div>
+
+<br/>
+
 ## 🧰 Toolbox
 
 <div align="center">
@@ -156,7 +192,6 @@ A full-stack portal for job notifications, admit cards, results, answer keys, sc
 
 - 🧪 **CBSE Science Exhibition 2026–27, regional round.** *VIPAREET*: modelling the **Braess paradox** (why adding a road can slow everyone down) with springs, strings and a classroom route game.
 - 🏁 **Round 2** of IIT Gandhinagar's *BrainWiz* and IIT Bombay's *The Vault* pitch competition.
-- 🔥 **Arduino builds** with my electronics mentor: a fire-extinguishing robot, an obstacle-stopping car, a temperature and humidity monitor.
 - 🎓 Class 10 boards: **94.4%**, first in a class of 100+.
 - 💪 Undefeated at arm wrestling and badminton in school and around the neighbourhood. No CVE for that one, you'll have to trust me.
 
@@ -164,16 +199,14 @@ A full-stack portal for job notifications, admit cards, results, answer keys, sc
 
 <!-- ═══════════════════════════════  STATS  ═══════════════════════════════ -->
 
-<details>
-<summary><b>📊 GitHub stats</b></summary>
-<br/>
+## 📊 GitHub stats
+
 <div align="center">
 <img height="165" src="https://github-readme-stats.shion.dev/api?username=rishaankgupta&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=7c3aed&text_color=c9d1d9" alt="GitHub stats"/>
 <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=rishaankgupta&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="Top languages"/>
 <br/>
 <img src="https://streak-stats.demolab.com/?user=rishaankgupta&hide_border=true&background=0d1117&ring=7c3aed&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="Streak"/>
 </div>
-</details>
 
 <br/>
 
