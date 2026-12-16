@@ -30,7 +30,7 @@ Almost everything on this profile was written on an **Android phone**, in Termux
 So far that has led to:
 
 - a **sole-author arXiv paper** on how LLMs can be compressed;
-- **security fixes credited to me** by AWS, curl, Samlify and vltpkg;
+- **security fixes credited to me** by AWS, Samlify and vltpkg, and a patch **merged into curl**;
 - a **programming language** you can write in Hinglish.
 
 <br/>
@@ -70,7 +70,7 @@ I read code that other people depend on and look for the places where it trusts 
 | Project | What I found or fixed | Public credit |
 |:--|:--|:--|
 | ☁️ **AWS Labs** · document-loader MCP server | Path traversal: the tool could read files outside its allowed folder | [CVE-2026-130901](https://www.cve.org/CVERecord?id=CVE-2026-130901) · [AWS bulletin](https://aws.amazon.com/security/security-bulletins/2026-195-aws/) · [advisory](https://github.com/awslabs/mcp/security/advisories/GHSA-9wg4-8hq4-rfwv) |
-| 🌀 **curl** | Kept SSH usernames out of ordinary verbose output; they now appear only with explicit SSH tracing | [PR #22922](https://github.com/curl/curl/pull/22922) · [welcomed as commit author #1586](https://mastodon.social/@bagder/117625038197906358) by Daniel Stenberg |
+| 🌀 **curl** | Kept SSH usernames out of ordinary verbose output; they now appear only with explicit SSH tracing | Merged upstream: [commit 19480eb](https://github.com/curl/curl/commit/19480eb94d) ([PR #22922](https://github.com/curl/curl/pull/22922)) · [welcomed as commit author #1586](https://mastodon.social/@bagder/117625038197906358) by Daniel Stenberg |
 | 🔐 **Samlify** · SAML login library | Login responses accepted without a signed `InResponseTo` check | [v2.15.0 release notes](https://github.com/tngan/samlify/releases/tag/v2.15.0) (GHSA-wj54-2vfp-35f2) |
 | 📦 **vltpkg** · package manager | Command injection in CI: a crafted branch name could run commands | [GHSA-693f-5m3c-973f](https://github.com/vltpkg/vltpkg/security/advisories/GHSA-693f-5m3c-973f) · [fix](https://github.com/vltpkg/vltpkg/pull/1796) |
 | 🤖 **Claude-Skills** | Same class of shell injection in a GitHub workflow template | [fix PR #35](https://github.com/borghei/Claude-Skills/pull/35) · credited in README |
